@@ -1,10 +1,10 @@
 {
-  "version": "1.0.25",
-  "date": "2026-11-26",
-  "notes": "Căn chỉnh thông minh (khoảng đều, đối xứng qua gáy, bằng cỡ, thước đo); xoay ảnh trong khung; Shift giữ tỉ lệ, hết tự phóng ảnh; tỉ lệ khung kín trang; nút Lưu thiết kế; đuôi .wpa và tự lưu album.",
+  "version": "1.0.26",
+  "date": "2026-12-06",
+  "notes": "Chọn màu nền tự do (bảng màu, mã HEX, R G B); xuất PNG nền trong suốt chỉ có ảnh và chữ.",
   "downloads": {
-    "arm64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.25/WedpixAlbum-AppleSilicon.zip",
-    "x64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.25/WedpixAlbum-Intel.zip",
-    "win": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.25/WedpixAlbum-Windows-Setup.exe"
+    "arm64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.26/WedpixAlbum-AppleSilicon.zip",
+    "x64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.26/WedpixAlbum-Intel.zip",
+    "win": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.26/WedpixAlbum-Windows-Setup.exe"
   }
 }
