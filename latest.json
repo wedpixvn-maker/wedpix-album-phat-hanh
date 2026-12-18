@@ -1,10 +1,10 @@
 {
-  "version": "1.0.27",
-  "date": "2026-12-15",
-  "notes": "Wedpix Album nay miễn phí toàn bộ: đăng nhập Google là dàn trang và xuất file thoải mái, không cần mua bản quyền. Sửa lỗi báo nhầm chưa có bản quyền khi xuất file.",
+  "version": "1.0.28",
+  "date": "2026-12-18",
+  "notes": "Tải về dùng thử miễn phí: dàn trang thoải mái, trang có dấu chìm. Bấm Xuất file để mua bản quyền 479.000đ bằng QR chuyển khoản ngay trong app, tiền về là mở khoá, hết dấu chìm.",
   "downloads": {
-    "arm64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.27/WedpixAlbum-AppleSilicon.zip",
-    "x64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.27/WedpixAlbum-Intel.zip",
-    "win": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.27/WedpixAlbum-Windows-Setup.exe"
+    "arm64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.28/WedpixAlbum-AppleSilicon.zip",
+    "x64": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.28/WedpixAlbum-Intel.zip",
+    "win": "https://github.com/wedpixvn-maker/wedpix-album-phat-hanh/releases/download/v1.0.28/WedpixAlbum-Windows-Setup.exe"
   }
 }
